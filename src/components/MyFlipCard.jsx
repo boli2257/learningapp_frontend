@@ -6,7 +6,7 @@ const MyFlipCard = ({currentCard, currentIndex}) => {
     
  currentCard && console.log(currentCard)
   return (
-    <div className='cardHolder'>
+    <div className='cardholder'>
         
         <ReactFlipCard
                 flipTrigger={'onClick'}

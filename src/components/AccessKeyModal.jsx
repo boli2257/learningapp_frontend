@@ -1,7 +1,6 @@
 import * as React from "react";
 import Button from "@mui/joy/Button";
 import FormControl from "@mui/joy/FormControl";
-import FormLabel from "@mui/joy/FormLabel";
 import Input from "@mui/joy/Input";
 import Modal from "@mui/joy/Modal";
 import ModalDialog from "@mui/joy/ModalDialog";
@@ -19,7 +18,7 @@ export default function AccessKeyModal({ open, onClose, onSuccess }) {
 
   const handleSubmit = async (event) => {
     event.preventDefault();
-    const result = await verifyKey(key); //  true/false
+    const result = await verifyKey(key)
     if (result) {
       onClose();
       onSuccess();

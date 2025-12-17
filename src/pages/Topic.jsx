@@ -1,8 +1,7 @@
-import React, { useContext, useEffect, useState } from "react";
-import { MyUserContext } from "../context/AuthContext";
+import React, {  useEffect, useState } from "react";
+import { MyAuthContext } from "../context/AuthContext";
 import { useNavigate } from "react-router";
 import { readTopicsOnce } from "../fireBaseBackend";
-import AccessKeyModal from "../components/AccessKeyModal";
 
 const Topic = () => {
   

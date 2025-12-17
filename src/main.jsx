@@ -3,14 +3,14 @@ import { createRoot } from "react-dom/client";
 import "./index.css";
 import App from "./App.jsx";
 import { BrowserRouter } from "react-router";
-import AuthContext from "./context/AuthContext.jsx";
+import { AuthProvider } from "./context/AuthContext.jsx";
 
 createRoot(document.getElementById("root")).render(
   
-    <AuthContext>
+    <AuthProvider>
       <BrowserRouter>
         <App />
       </BrowserRouter>
-    </AuthContext>
+    </AuthProvider>
   
 );
